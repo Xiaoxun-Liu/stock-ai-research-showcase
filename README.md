@@ -6,6 +6,10 @@ This repository is the public engineering showcase. The production research rule
 
 The figures below are drawings of a synthetic bundle produced by `scripts/dashboard_demo.py`. They are not market data.
 
+## Related project
+
+[qqp-cd-backtest-showcase](https://github.com/Xiaoxun-Liu/qqp-cd-backtest-showcase): Causal backtest engine: next-open fills, fees and slippage, buy-and-hold and DCA benchmarks, and no-lookahead tests.
+
 ## Dashboards
 
 ![Synthetic daily dashboard with price, moving averages, RSI, a simulated book, and quality gates](docs/images/daily_dashboard.png)
