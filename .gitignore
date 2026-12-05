@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+var/
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+rejections.jsonl
+.env
+.env.*
+*.pem
+*.key
